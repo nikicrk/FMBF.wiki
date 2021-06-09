@@ -1,0 +1,9 @@
+{{short description|Set of subroutine definitions, protocols, and tools for building software and applications}}
+
+{{other uses}}
+{{hatnote|"Api.php" redirects here. For the Wikipedia API, see {{Plain link|[Special:ApiHelp]}}.|selfref=true}}
+
+In [[computing]], an '''application programming interface''' ('''API''') is an [[Interface (computing)|interface]] that defines interactions between multiple [[software application]]s or mixed [[computer hardware|hardware]]-software intermediaries.<ref>{{Cite web |url=https://www.hubspire.com/resources/general/application-programming-interface/ |title=What is an API |website=Hubspire}}</ref> It defines the kinds of [[System call|calls]] or requests that can be made, how to make them, the [[Data type|data format]]s that should be used, the conventions to follow, etc. It can also provide extension mechanisms so that users can extend existing functionality in various ways and to varying degrees.<ref name="Fisher1">{{Cite web |url=https://books.google.com/books?id=YToEAAAAMBAJ&q=application+programming+interface&pg=PA6 |title=OS/2 EE to Get 3270 Interface Early |last=Fisher |first=Sharon |date=1989 |website=Google Books}}</ref> An API can be entirely custom, specific to a component, or designed based on an industry-standard to ensure [[interoperability]]. Through [[information hiding]], APIs enable [[modular programming]], allowing users to use the interface independently of the implementation.
+
+Reference to [[Web API]]s is currently the most common use of the term.<ref name="Lane2019" /> There are also APIs for [[programming language]]s, [[library (computing)|software libraries]], computer [[operating system]]s, and computer hardware. APIs originated in the 1940s, though the term ''API'' did not emerge until the 1960s and 70s.
+Autor: by nikyi.py
